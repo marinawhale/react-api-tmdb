@@ -1,20 +1,27 @@
-<<<<<<< HEAD
-# React + Vite
+# React Movies - API TMDB
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação React para listagem e pesquisa de filmes utilizando a API do The Movie Database (TMDB). O projeto exibe os títulos mais bem avaliados e oferece detalhes individuais de cada obra.
 
-Currently, two official plugins are available:
+## 🚀 Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Destaques:** Exibição dos filmes com melhores avaliações.
+- **Busca:** Pesquisa dinâmica por títulos.
+- **Detalhes:** Informações completas sobre o filme selecionado.
 
-## React Compiler
+## 🛠️ Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React**
+- **Vite**
+- **React Router**
 
-## Expanding the ESLint configuration
+## 📚 Créditos e Referências
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# react-api-tmdb
->>>>>>> 4a548fb785e92ff8f2250b623e4a9d3b49c9520b
+Este projeto foi desenvolvido acompanhando o curso:
+- **YouTube:** [Matheus Battisti - Hora de Codar / PROJETO DE FILMES COM REACT E API DO TMDB (REACT ROUTER, REACT HOOKS) / https://www.youtube.com/watch?v=XqxUHVVO7-U
+
+## 🔧 Instalação
+
+```bash
+git clone [https://github.com/marinawhale/react-api-tmdb.git](https://github.com/marinawhale/react-api-tmdb.git)
+npm install
+npm run dev
